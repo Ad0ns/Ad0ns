@@ -1,13 +1,13 @@
-<h1 align="center">Hi, I'm Adonis</h1>
-<h3 align="center">A passionate developer from Greece</h3>
+# Hi, I'm Adonis
 
--  I’m currently learning **Python**
+Junior DevOps Engineer from Greece, with a background in networks and systems.
 
--  I’m looking to collaborate on **Python projects**
+**What I work with:** Linux, Docker, Python, Git, CI/CD, Fortinet and Cisco networking
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/adonis-kalaitzis" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="adonis-kalaitzis" height="30" width="40" /></a>
-</p>
+**Learning now:** Kubernetes and Terraform
 
+**Building now:** Gain Tracker, a workout app made with React Native, TypeScript and Supabase. The code is private while I finish it.
 
+**Open to:** junior DevOps, cloud and systems roles from March 2027, in Greece or remote
+
+**Contact:** https://www.linkedin.com/in/adonis-kalaitzis/
